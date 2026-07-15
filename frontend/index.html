@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>House Price CSV Predictor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"> 
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <p class="kicker">FastAPI Frontend</p>
+      <h1>House Prediction CSV Uploader</h1>
+      <p class="subtitle">
+        Upload a CSV file with the expected model columns and download predictions as a new CSV.
+      </p>
+
+      <div class="panel">
+        <label for="csvFile" class="label">Choose CSV File</label>
+        <input id="csvFile" name="csvFile" type="file" accept=".csv,text/csv" />
+
+        <label for="resultFileName" class="label">Results Download Filename</label>
+        <input id="resultFileName" name="resultFileName" type="text" value="predictions" placeholder="predictions" />
+
+        <button id="uploadBtn" class="btn" type="button">Upload And Predict</button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"> Note: Please click the above button when the file is selected </p>
+
+      <details class="details">
+        <summary>Expected CSV Columns</summary>
+        <code>MedInc, HouseAge, AveRooms, AveBedrms, Population, AveOccup, Latitude, Longitude</code>
+      </details>
+    </section>
+  </main>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>

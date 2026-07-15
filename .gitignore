@@ -1,0 +1,54 @@
+# # Python-generated files
+# __pycache__/
+# *.py[oc]
+# build/
+# dist/
+# wheels/
+# *.egg-info
+
+# # Virtual environments
+# #.venv
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large ML model artifacts stored in S3
+*.joblib
+*.pkl
+*.pickle
+
+# Generated prediction outputs
+predictions.csv
+predictions_*.csv
+results/
+
+# Local backup / temporary folders
+backup/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker local override files
+docker-compose.override.yml
